@@ -4,6 +4,10 @@ Kept in the shape of [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), v
 
 ## [Unreleased]
 
+### Changed
+
+- `LICENSE` names rokokol as the copyright holder, formerly ilysha
+
 ## [1.3.0] - 2026-10-11
 
 ### Changed
